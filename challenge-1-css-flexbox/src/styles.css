@@ -1,0 +1,208 @@
+/* Basic Resets */
+:root {
+    --primary: #2ecc71;
+    --secondary: #3498db;
+    --bg-dark: #1e293b;
+    --text-light: #f8fafc;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', system-ui, sans-serif;
+    background-color: var(--bg-dark);
+    color: var(--text-light);
+    line-height: 1.5;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+/* ========================================= */
+/*       CHALLENGE: NAVBAR LAYOUT            */
+/* ========================================= */
+
+.navbar {
+    /* TODO: Use Flexbox to create the navbar layout */
+    /* 1. Make the navbar a flex container */
+    /* 2. Space the logo and links apart (logo left, links right) */
+    /* 3. Vertically align items in the center */
+
+    background-color: rgba(30, 41, 59, 0.95);
+    padding: 1rem 2rem;
+    border-bottom: 1px solid #334155;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 800;
+    letter-spacing: -0.05em;
+    color: var(--primary);
+}
+
+.menu-toggle {
+    display: none;
+    /* Hidden on desktop by default */
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.nav-links {
+    /* TODO: Fix the navigation links layout */
+    /* 1. Display links in a row */
+    /* 2. Add gap between links */
+
+}
+
+.nav-links a {
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.nav-links a:hover {
+    color: var(--primary);
+}
+
+
+/* ========================================= */
+/*       CHALLENGE: HERO SECTION             */
+/* ========================================= */
+
+.hero {
+    /* TODO: Center the hero content */
+    /* 1. Make hero a flex container */
+    /* 2. Center content vertically and horizontally */
+    /* 3. Set text-align to center */
+
+    height: 80vh;
+    padding: 2rem;
+    background: radial-gradient(circle at top right, #334155 0%, transparent 40%);
+}
+
+.hero-content {
+    max-width: 800px;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+    line-height: 1.1;
+    background: linear-gradient(to right, #fff, #94a3b8);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero p {
+    font-size: 1.25rem;
+    color: #94a3b8;
+    margin-bottom: 2rem;
+}
+
+.hero-buttons {
+    /* TODO: Layout the buttons */
+    /* 1. Use flex to arrange buttons */
+    /* 2. Add gap between them */
+    /* 3. Center them horizontally */
+
+}
+
+.btn {
+    padding: 0.75rem 1.5rem;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    transition: transform 0.1s;
+}
+
+.btn:active {
+    transform: scale(0.98);
+}
+
+.btn.primary {
+    background-color: var(--primary);
+    color: #0f172a;
+}
+
+.btn.secondary {
+    background-color: transparent;
+    border: 1px solid #475569;
+    color: var(--text-light);
+}
+
+/* ========================================= */
+/*       CHALLENGE: MEDIA QUERIES            */
+/* ========================================= */
+
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: block;
+        /* Show menu button on mobile */
+    }
+
+    .nav-links {
+        /* TODO: Mobile Menu Layout */
+        /* 1. When active, display as column */
+        /* 2. Position absolutely or stack normally (stacking is easier for this challenge: flex-direction: column) */
+        /* 3. Hide by default using display: none if not active */
+
+        display: none;
+        width: 100%;
+        margin-top: 1rem;
+        background-color: #334155;
+        padding: 1rem;
+        border-radius: 8px;
+    }
+
+    .nav-links.active {
+        /* TODO: Show the menu when active */
+
+    }
+
+    /* TODO: Navbar Flex Wrap */
+    /* Allow the navbar to wrap so the mobile menu can drop down to a new line */
+    .navbar {}
+
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+}
+
+/* Feature Grid (Example - No edits needed here) */
+.features-preview {
+    padding: 4rem 2rem;
+    background-color: #0f172a;
+    text-align: center;
+}
+
+.feature-grid {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 2rem;
+    flex-wrap: wrap;
+}
+
+.feature-card {
+    background: #1e293b;
+    padding: 2rem;
+    border-radius: 8px;
+    width: 200px;
+    border: 1px solid #334155;
+}
